@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexusShield — Advanced Cybersecurity</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;600;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- GRID & SCANLINES -->
+<div class="grid-bg"></div>
+<div class="scanlines"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <img src="assests/logo-dark.png" alt="STACKLY Logo">
+  </div>
+  <ul class="nav-links">
+    <li><a href="404pages.html">Services</a></li>
+    <li><a href="404pages.html">How It Works</a></li>
+    <li><a href="404pages.html">Features</a></li>
+    <li><a href="404pages.html">Pricing</a></li>
+  </ul>
+ <a href="404pages.html">
+    <button class="nav-cta">Deploy Now</button>
+</a>
+</nav>
+
+<!-- ============================================================ -->
+<!-- SECTION 1: HERO -->
+<!-- ============================================================ -->
+<section id="hero">
+  <canvas id="particle-canvas"></canvas>
+  <div class="hero-scan"></div>
+
+  <div class="hero-label">Advanced Threat Intelligence Platform</div>
+
+  <h1 class="hero-title glitch" data-text="DEFEND THE">
+    <span class="accent">DEFEND</span> THE<br>DIGITAL <span class="accent2">FRONTIER</span>
+  </h1>
+
+  <p class="hero-sub">Real-time threat detection, AI-powered response, and zero-trust architecture — protecting critical infrastructure with military-grade precision.</p>
+
+  <div class="hero-ctas">
+    <a href="404pages.html" class="btn-primary">Start Free Trial</a>
+    <a href="404pages.html" class="btn-secondary">Watch Demo</a>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="stat-num" data-count="2.4" data-suffix="B+">0</span>
+      <span class="stat-label">Threats Blocked</span>
+    </div>
+    <div class="hero-stat">
+      <span class="stat-num" data-count="99.99" data-suffix="%">0</span>
+      <span class="stat-label">Uptime SLA</span>
+    </div>
+    <div class="hero-stat">
+      <span class="stat-num" data-count="0.3" data-suffix="ms">0</span>
+      <span class="stat-label">Response Time</span>
+    </div>
+    <div class="hero-stat">
+      <span class="stat-num" data-count="147" data-suffix="+">0</span>
+      <span class="stat-label">Countries Protected</span>
+    </div>
+  </div>
+
+  <!-- ANIMATED SHIELD SVG -->
+  <div class="hero-visual" style="animation: fadeIn 1.2s 1.2s ease forwards, floatShield 6s 2s ease-in-out infinite;">
+    <svg class="shield-svg" viewBox="0 0 400 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Outer ring rotating -->
+      <circle cx="200" cy="210" r="170" stroke="rgba(0,255,159,0.1)" stroke-width="1" stroke-dasharray="8 4"/>
+      <circle cx="200" cy="210" r="170" stroke="rgba(0,255,159,0.15)" stroke-width="0.5" stroke-dasharray="4 20"/>
+      <g style="transform-origin:200px 210px; animation: rotateRing 20s linear infinite;">
+        <circle cx="200" cy="210" r="152" stroke="rgba(0,238,255,0.2)" stroke-width="1" stroke-dasharray="12 8"/>
+        <!-- Orbiting dot -->
+        <circle cx="200" cy="58" r="4" fill="var(--neon-cyan)" opacity="0.8"/>
+      </g>
+      <g style="transform-origin:200px 210px; animation: rotateRingReverse 15s linear infinite;">
+        <circle cx="200" cy="210" r="130" stroke="rgba(0,255,159,0.12)" stroke-width="0.5" stroke-dasharray="6 14"/>
+        <circle cx="200" cy="80" r="3" fill="var(--neon-green)" opacity="0.8"/>
+      </g>
+      <!-- Shield body -->
+      <path d="M200 30 L340 90 L340 210 C340 300 200 380 200 380 C200 380 60 300 60 210 L60 90 Z"
+        fill="rgba(2,11,18,0.9)" stroke="rgba(0,255,159,0.5)" stroke-width="1.5"/>
+      <!-- Shield inner -->
+      <path d="M200 60 L320 110 L320 210 C320 285 200 355 200 355 C200 355 80 285 80 210 L80 110 Z"
+        fill="rgba(0,255,159,0.03)" stroke="rgba(0,255,159,0.15)" stroke-width="0.5"/>
+      <!-- Shield emblem -->
+      <path d="M200 120 L240 140 L240 190 C240 225 200 250 200 250 C200 250 160 225 160 190 L160 140 Z"
+        fill="rgba(0,255,159,0.08)" stroke="rgba(0,255,159,0.6)" stroke-width="1.5"/>
+      <!-- Lock icon -->
+      <rect x="185" y="178" width="30" height="24" rx="2" fill="none" stroke="rgba(0,255,159,0.9)" stroke-width="1.5"/>
+      <path d="M191 178 L191 172 C191 165 209 165 209 172 L209 178" fill="none" stroke="rgba(0,255,159,0.9)" stroke-width="1.5"/>
+      <circle cx="200" cy="190" r="3" fill="rgba(0,255,159,0.9)"/>
+      <!-- Corner decorations -->
+      <line x1="60" y1="120" x2="80" y2="120" stroke="rgba(0,255,159,0.4)" stroke-width="1.5"/>
+      <line x1="60" y1="120" x2="60" y2="140" stroke="rgba(0,255,159,0.4)" stroke-width="1.5"/>
+      <line x1="340" y1="120" x2="320" y2="120" stroke="rgba(0,255,159,0.4)" stroke-width="1.5"/>
+      <line x1="340" y1="120" x2="340" y2="140" stroke="rgba(0,255,159,0.4)" stroke-width="1.5"/>
+      <!-- Glow effect -->
+      <ellipse cx="200" cy="380" rx="60" ry="12" fill="rgba(0,255,159,0.08)"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 2: TICKER -->
+<!-- ============================================================ -->
+<div id="ticker">
+  <div class="ticker-label">🔴 Live Threats</div>
+  <div style="overflow:hidden; flex:1;">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SECTION 3: SERVICES -->
+<!-- ============================================================ -->
+<section id="services">
+  <div class="section-header reveal">
+    <span class="section-tag">What We Do</span>
+    <h2 class="section-title">Core <span class="hl">Security</span> Modules</h2>
+    <p class="section-desc">Six battle-tested layers of defense forming an impenetrable security architecture.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-num">01</div>
+      <div class="service-icon">
+        <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M26 4L44 12V24C44 35 26 48 26 48C26 48 8 35 8 24V12L26 4Z" stroke="#00ff9f" stroke-width="1.5"/>
+          <path d="M18 26L23 31L34 20" stroke="#00ff9f" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="service-name">Threat Detection</div>
+      <div class="service-desc">AI-powered behavioral analytics identify anomalies before they escalate into breaches. Real-time signals from 250+ threat feeds.</div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-num">02</div>
+      <div class="service-icon">
+        <svg viewBox="0 0 52 52" fill="none">
+          <rect x="8" y="14" width="36" height="24" rx="2" stroke="#00eeff" stroke-width="1.5"/>
+          <path d="M20 14V10M32 14V10M16 26H36M16 32H28" stroke="#00eeff" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="service-name">SIEM Integration</div>
+      <div class="service-desc">Seamlessly aggregate logs from every endpoint, cloud service, and network device into a single unified security dashboard.</div>
+    </div>
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-num">03</div>
+      <div class="service-icon">
+        <svg viewBox="0 0 52 52" fill="none">
+          <circle cx="26" cy="26" r="16" stroke="#ff2d55" stroke-width="1.5"/>
+          <path d="M26 18V26L32 32" stroke="#ff2d55" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="26" cy="26" r="3" fill="#ff2d55"/>
+        </svg>
+      </div>
+      <div class="service-name">Incident Response</div>
+      <div class="service-desc">Automated playbooks slash mean time to respond. Our SOC team deploys containment protocols within 90 seconds of detection.</div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-num">04</div>
+      <div class="service-icon">
+        <svg viewBox="0 0 52 52" fill="none">
+          <path d="M10 26C10 26 18 18 26 18C34 18 42 26 42 26C42 26 34 34 26 34C18 34 10 26 10 26Z" stroke="#ffb800" stroke-width="1.5"/>
+          <circle cx="26" cy="26" r="5" stroke="#ffb800" stroke-width="1.5"/>
+          <circle cx="26" cy="26" r="2" fill="#ffb800"/>
+        </svg>
+      </div>
+      <div class="service-name">Vulnerability Scanning</div>
+      <div class="service-desc">Continuous CVE scanning across your entire attack surface. Prioritized remediation paths aligned with CVSS severity scores.</div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-num">05</div>
+      <div class="service-icon">
+        <svg viewBox="0 0 52 52" fill="none">
+          <rect x="14" y="10" width="24" height="32" rx="2" stroke="#00ff9f" stroke-width="1.5"/>
+          <path d="M20 18H32M20 24H32M20 30H26" stroke="#00ff9f" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M32 32L38 38" stroke="#00ff9f" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="38" cy="38" r="4" stroke="#00ff9f" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="service-name">Compliance Auditing</div>
+      <div class="service-desc">Stay ahead of SOC 2, ISO 27001, GDPR, and HIPAA requirements. Automated evidence collection and audit-ready reporting.</div>
+    </div>
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-num">06</div>
+      <div class="service-icon">
+        <svg viewBox="0 0 52 52" fill="none">
+          <path d="M26 8L40 16V28C40 38 26 46 26 46C26 46 12 38 12 28V16L26 8Z" stroke="#00eeff" stroke-width="1.5"/>
+          <line x1="20" y1="22" x2="32" y2="22" stroke="#00eeff" stroke-width="1.5"/>
+          <line x1="26" y1="16" x2="26" y2="36" stroke="#00eeff" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="service-name">Zero Trust Network</div>
+      <div class="service-desc">Never trust, always verify. Micro-segmentation and identity-based access control built for the modern distributed enterprise.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 4: LIVE THREAT MAP -->
+<!-- ============================================================ -->
+<section id="threat-map">
+  <div class="section-header reveal">
+    <span class="section-tag">Real-Time Intelligence</span>
+    <h2 class="section-title">Global <span class="hl">Threat</span> Activity</h2>
+    <p class="section-desc">Live attack vectors visualized across our protected network in real time.</p>
+  </div>
+  <div class="map-container reveal">
+    <canvas id="map-canvas"></canvas>
+  </div>
+  <div class="map-legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#ff2d55; box-shadow: 0 0 6px #ff2d55;"></div><span class="legend-text">Critical Attack</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:#ffb800; box-shadow: 0 0 6px #ffb800;"></div><span class="legend-text">Medium Threat</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:#00ff9f; box-shadow: 0 0 6px #00ff9f;"></div><span class="legend-text">Blocked / Neutralized</span></div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 5: STATS / METRICS -->
+<!-- ============================================================ -->
+<section id="stats">
+  <div class="stats-grid">
+    <div class="stat-block reveal reveal-delay-1">
+      <span class="stat-big"><span class="counter" data-target="2400000000" data-suffix="">2.4B</span></span>
+      <div class="stat-desc">Threats Neutralized</div>
+    </div>
+    <div class="stat-block reveal reveal-delay-2">
+      <span class="stat-big"><span class="counter2">99.99</span><span class="stat-unit">%</span></span>
+      <div class="stat-desc">Detection Accuracy</div>
+    </div>
+    <div class="stat-block reveal reveal-delay-3">
+      <span class="stat-big"><span class="counter2">0.3</span><span class="stat-unit">ms</span></span>
+      <div class="stat-desc">Avg. Response Time</div>
+    </div>
+    <div class="stat-block reveal reveal-delay-4">
+      <span class="stat-big"><span class="counter2">147</span><span class="stat-unit">+</span></span>
+      <div class="stat-desc">Countries Covered</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 6: HOW IT WORKS -->
+<!-- ============================================================ -->
+<section id="how-it-works">
+  <div class="section-header reveal">
+    <span class="section-tag">Process</span>
+    <h2 class="section-title">How <span class="hl">NexusShield</span> Works</h2>
+    <p class="section-desc">A five-stage defense pipeline that converts threat intelligence into actionable security outcomes.</p>
+  </div>
+
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+    <div class="steps-container">
+      <div class="steps-line"></div>
+      <div class="step">
+        <div class="step-num-wrap"><div class="step-num">01</div></div>
+        <div class="step-content">
+          <div class="step-title">Ingest &amp; Normalize</div>
+          <p class="step-desc">Collect telemetry from endpoints, network devices, cloud APIs, and third-party feeds. All data normalized into a unified schema for analysis.</p>
+          <span class="step-badge">petabyte-scale ingestion</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num-wrap"><div class="step-num">02</div></div>
+        <div class="step-content">
+          <div class="step-title">AI Correlation Engine</div>
+          <p class="step-desc">Machine learning models trained on 15 years of attack data correlate signals across millions of events to surface genuine threats with minimal false positives.</p>
+          <span class="step-badge">MITRE ATT&amp;CK aligned</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num-wrap"><div class="step-num">03</div></div>
+        <div class="step-content">
+          <div class="step-title">Risk Prioritization</div>
+          <p class="step-desc">Threats are scored dynamically based on asset criticality, attack confidence, and business context — your team always knows what to tackle first.</p>
+          <span class="step-badge">dynamic CVSS scoring</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num-wrap"><div class="step-num">04</div></div>
+        <div class="step-content">
+          <div class="step-title">Automated Response</div>
+          <p class="step-desc">Pre-built and custom playbooks auto-contain threats: isolate hosts, revoke credentials, block IPs — all without human intervention.</p>
+          <span class="step-badge">SOAR-powered</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num-wrap"><div class="step-num">05</div></div>
+        <div class="step-content">
+          <div class="step-title">Continuous Learning</div>
+          <p class="step-desc">Every incident feeds back into the models. Your environment becomes uniquely hardened over time with battle-tested intelligence.</p>
+          <span class="step-badge">adaptive defense loop</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- THREAT LEVEL PANEL -->
+    <div style="padding-top: 1rem;">
+      <div style="background: var(--dark-card); border: 1px solid rgba(0,255,159,0.1); padding: 2rem; margin-bottom: 1.5rem;" class="reveal">
+        <div style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--neon-green); letter-spacing: 3px; margin-bottom: 1.5rem; text-transform: uppercase;">// Current Threat Landscape</div>
+        <div class="threat-bar-wrap">
+          <div class="threat-bar-label"><span>Ransomware</span><span style="color: var(--neon-red);">CRITICAL</span></div>
+          <div class="threat-bar-track"><div class="threat-bar-fill" style="width: 87%; background: linear-gradient(90deg, #ff2d55, #ff6b7a);"></div></div>
+        </div>
+        <div class="threat-bar-wrap">
+          <div class="threat-bar-label"><span>Phishing</span><span style="color: var(--neon-amber);">HIGH</span></div>
+          <div class="threat-bar-track"><div class="threat-bar-fill" style="width: 72%; background: linear-gradient(90deg, #ffb800, #ffd166);"></div></div>
+        </div>
+        <div class="threat-bar-wrap">
+          <div class="threat-bar-label"><span>DDoS Attacks</span><span style="color: var(--neon-amber);">HIGH</span></div>
+          <div class="threat-bar-track"><div class="threat-bar-fill" style="width: 65%; background: linear-gradient(90deg, #ffb800, #ffd166);"></div></div>
+        </div>
+        <div class="threat-bar-wrap">
+          <div class="threat-bar-label"><span>Insider Threats</span><span style="color: var(--neon-cyan);">MEDIUM</span></div>
+          <div class="threat-bar-track"><div class="threat-bar-fill" style="width: 43%; background: linear-gradient(90deg, #00eeff, #66f2ff);"></div></div>
+        </div>
+        <div class="threat-bar-wrap">
+          <div class="threat-bar-label"><span>Supply Chain</span><span style="color: var(--neon-green);">LOW</span></div>
+          <div class="threat-bar-track"><div class="threat-bar-fill" style="width: 28%; background: linear-gradient(90deg, #00ff9f, #66ffcc);"></div></div>
+        </div>
+      </div>
+      <div style="background: var(--dark-card); border: 1px solid rgba(0,255,159,0.1); padding: 2rem;" class="reveal">
+        <div style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--neon-cyan); letter-spacing: 3px; margin-bottom: 1.5rem; text-transform: uppercase;">// Protection Status</div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div style="text-align: center; padding: 1rem; border: 1px solid rgba(0,255,159,0.08);">
+            <div style="font-family: var(--font-display); font-size: 1.8rem; color: var(--neon-green); font-weight: 900;">ACTIVE</div>
+            <div style="font-family: var(--font-mono); font-size: 0.65rem; color: var(--text-dim); letter-spacing: 2px;">SHIELD STATUS</div>
+          </div>
+          <div style="text-align: center; padding: 1rem; border: 1px solid rgba(0,255,159,0.08);">
+            <div style="font-family: var(--font-display); font-size: 1.8rem; color: var(--neon-amber); font-weight: 900;">3</div>
+            <div style="font-family: var(--font-mono); font-size: 0.65rem; color: var(--text-dim); letter-spacing: 2px;">ALERTS TODAY</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 7: LIVE TERMINAL -->
+<!-- ============================================================ -->
+<section id="terminal-section">
+  <div class="section-header reveal">
+    <span class="section-tag">Real-Time Console</span>
+    <h2 class="section-title">Watch The <span class="hl">System</span> Work</h2>
+  </div>
+  <div class="terminal reveal" id="terminal">
+    <div class="terminal-bar">
+      <div class="t-dot t-red"></div>
+      <div class="t-dot t-amber"></div>
+      <div class="t-dot t-green"></div>
+      <span class="terminal-title">nexusshield@soc-alpha ~ threat-monitor v4.2.1</span>
+    </div>
+    <div class="terminal-body" id="terminalBody">
+      <span class="t-line"><span class="t-path">nexus@soc-alpha</span>:<span class="t-cmd">~</span>$ nexus monitor --live --all-threats</span>
+      <span class="t-line"><span class="t-ok">[✓]</span> Connecting to threat intelligence mesh...</span>
+      <span class="t-line"><span class="t-ok">[✓]</span> Authenticated — 3 active operators online</span>
+      <span class="t-line t-dim">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span>
+      <span id="liveTerminalLines"></span>
+      <span class="cursor-blink"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 8: FEATURES -->
+<!-- ============================================================ -->
+<section id="features">
+  <div class="section-header reveal">
+    <span class="section-tag">Capabilities</span>
+    <h2 class="section-title">Built For <span class="hl">Enterprise</span> Scale</h2>
+    <p class="section-desc">Every feature engineered for security teams operating at the edge.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card reveal reveal-delay-1">
+      <div class="feature-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L20 6V12C20 17 12 22 12 22C12 22 4 17 4 12V6L12 2Z"/>
+          <path d="M9 12L11 14L15 10"/>
+        </svg>
+      </div>
+      <div>
+        <div class="feature-name">AI-Powered Detection</div>
+        <p class="feature-desc">Neural networks trained on petabytes of breach data detect novel zero-day exploits with 99.7% confidence before signatures exist.</p>
+      </div>
+    </div>
+    <div class="feature-card reveal reveal-delay-2">
+      <div class="feature-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M12 2V5M12 19V22M2 12H5M19 12H22"/>
+          <path d="M4.93 4.93L7.05 7.05M16.95 16.95L19.07 19.07M19.07 4.93L16.95 7.05M7.05 16.95L4.93 19.07"/>
+        </svg>
+      </div>
+      <div>
+        <div class="feature-name">360° Visibility</div>
+        <p class="feature-desc">Full-spectrum monitoring across endpoints, cloud workloads, identity systems, and OT/IoT environments from one unified pane.</p>
+      </div>
+    </div>
+    <div class="feature-card reveal reveal-delay-3">
+      <div class="feature-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="feature-name">Lightning Response</div>
+        <p class="feature-desc">Sub-second automated containment halts lateral movement the moment an anomaly crosses your risk threshold — before damage spreads.</p>
+      </div>
+    </div>
+    <div class="feature-card reveal reveal-delay-4">
+      <div class="feature-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="3" y="11" width="18" height="11" rx="2"/>
+          <path d="M7 11V7C7 4.79 8.79 3 11 3H13C15.21 3 17 4.79 17 7V11"/>
+        </svg>
+      </div>
+      <div>
+        <div class="feature-name">Zero-Trust IAM</div>
+        <p class="feature-desc">Continuous identity verification with adaptive MFA, privileged access management, and least-privilege enforcement across all resources.</p>
+      </div>
+    </div>
+    <div class="feature-card reveal reveal-delay-1">
+      <div class="feature-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+        </svg>
+      </div>
+      <div>
+        <div class="feature-name">Real-Time Analytics</div>
+        <p class="feature-desc">Interactive threat dashboards with drill-down forensics. Surface attack paths, blast radius estimates, and remediation timelines at a glance.</p>
+      </div>
+    </div>
+    <div class="feature-card reveal reveal-delay-2">
+      <div class="feature-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="18" cy="5" r="3"/>
+          <circle cx="6" cy="12" r="3"/>
+          <circle cx="18" cy="19" r="3"/>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+        </svg>
+      </div>
+      <div>
+        <div class="feature-name">API-First Integration</div>
+        <p class="feature-desc">300+ native connectors for AWS, Azure, GCP, Splunk, Okta, Jira, ServiceNow and every major security tool in your stack.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 9: PRICING -->
+<!-- ============================================================ -->
+<section id="pricing">
+  <div class="section-header reveal" style="text-align:center; max-width: 600px; margin: 0 auto 4rem;">
+    <span class="section-tag" style="text-align:center;">Pricing</span>
+    <h2 class="section-title">Choose Your <span class="hl">Defense</span> Level</h2>
+    <p class="section-desc" style="max-width:100%;">Transparent pricing built for teams of every size. No hidden fees, no vendor lock-in.</p>
+  </div>
+  <div class="pricing-grid">
+    <!-- STARTER -->
+    <div class="price-card reveal reveal-delay-1">
+      <div class="price-plan">Sentinel</div>
+      <div class="price-amount"><span class="dollar">$</span>299</div>
+      <div class="price-period">per month / up to 50 endpoints</div>
+      <ul class="price-features">
+        <li>Threat detection &amp; alerting</li>
+        <li>SIEM log aggregation</li>
+        <li>Vulnerability scanning</li>
+        <li>Compliance dashboard</li>
+        <li class="inactive">Automated response playbooks</li>
+        <li class="inactive">Dedicated SOC analyst</li>
+        <li class="inactive">Custom integrations</li>
+      </ul>
+      <a href="404pages.html" class="btn-secondary" style="display:block; text-align:center; text-decoration:none; font-family:var(--font-mono); font-size:0.75rem; padding:0.8rem; border:1px solid rgba(0,255,159,0.2); color:var(--neon-green); letter-spacing:2px; transition: border-color 0.2s, box-shadow 0.2s;">Deploy Sentinel</a>
+    </div>
+    <!-- PRO -->
+    <div class="price-card featured reveal">
+      <div class="price-tag">Most Popular</div>
+      <div class="price-plan" style="color: var(--neon-green);">Guardian</div>
+      <div class="price-amount"><span class="dollar">$</span>899</div>
+      <div class="price-period">per month / up to 250 endpoints</div>
+      <ul class="price-features">
+        <li>All Sentinel features</li>
+        <li>Automated response playbooks</li>
+        <li>Zero Trust network access</li>
+        <li>Threat hunting sessions</li>
+        <li>Priority 24/7 SOC support</li>
+        <li>SOAR integration</li>
+        <li class="inactive">Custom integrations</li>
+      </ul>
+      <a href="404pages.html" class="btn-primary" style="display:block; text-align:center; text-decoration:none; font-family:var(--font-mono); font-size:0.75rem; padding:0.8rem; letter-spacing:2px; clip-path: none; transition: box-shadow 0.2s;">Deploy Guardian</a>
+    </div>
+    <!-- ENTERPRISE -->
+    <div class="price-card reveal reveal-delay-2">
+      <div class="price-plan">Fortress</div>
+      <div class="price-amount" style="font-size: 2.2rem;">Custom</div>
+      <div class="price-period">unlimited endpoints / dedicated</div>
+      <ul class="price-features">
+        <li>All Guardian features</li>
+        <li>Dedicated SOC analyst team</li>
+        <li>Custom integrations &amp; APIs</li>
+        <li>On-premise deployment option</li>
+        <li>Executive threat briefings</li>
+        <li>SLA: 15-min response time</li>
+        <li>Air-gapped environment support</li>
+      </ul>
+      <a href="404pages.html" class="btn-secondary" style="display:block; text-align:center; text-decoration:none; font-family:var(--font-mono); font-size:0.75rem; padding:0.8rem; border:1px solid rgba(0,238,255,0.2); color:var(--neon-cyan); letter-spacing:2px; transition: border-color 0.2s, box-shadow 0.2s;">Contact Sales</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 10: TESTIMONIALS -->
+<!-- ============================================================ -->
+<section id="testimonials">
+  <div class="section-header reveal">
+    <span class="section-tag">Trusted By</span>
+    <h2 class="section-title">What Security <span class="hl">Leaders</span> Say</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal reveal-delay-1">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"NexusShield reduced our mean time to detect by 94%. What used to take our SOC team 6 hours to identify, the platform surfaces in under 4 minutes — with full attack context already assembled."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">MK</div>
+        <div>
+          <div class="testi-name">Marcus Kim</div>
+          <div class="testi-role">CISO — Apex Financial Group</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal reveal-delay-2">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"After a near-miss ransomware incident, we went with NexusShield. Six months later they've blocked 14 confirmed intrusion attempts — automatically, without a single ticket to my team."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">SR</div>
+        <div>
+          <div class="testi-name">Sarah Reynolds</div>
+          <div class="testi-role">VP IT Security — Meridian Health</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal reveal-delay-3">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"The compliance automation alone was worth it. We passed our SOC 2 Type II audit with zero findings for the first time in five years. The evidence collection is completely hands-off."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">DL</div>
+        <div>
+          <div class="testi-name">David Liu</div>
+          <div class="testi-role">CTO — CloudBridge Technologies</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 11: PARTNERS -->
+<!-- ============================================================ -->
+<section id="partners">
+  <div class="partners-label">Trusted by security teams at 2,400+ organizations worldwide</div>
+  <div class="partners-row">
+    <div class="partner-logo">HEXACORP</div>
+    <div class="partner-logo">MERIDIAN</div>
+    <div class="partner-logo">VAULTEX</div>
+    <div class="partner-logo">NODEWAVE</div>
+    <div class="partner-logo">CIPHER&amp;CO</div>
+    <div class="partner-logo">STRATFOR</div>
+    <div class="partner-logo">NETRONIX</div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 12: CTA -->
+<!-- ============================================================ -->
+<section id="cta-section">
+  <div class="cta-glow"></div>
+  <div class="cta-terminal-text reveal">$ nexusshield --deploy --env=production --mode=fortress</div>
+  <h2 class="cta-heading reveal">
+    Secure Your<br>
+    <span class="hl">Infrastructure</span> Now
+  </h2>
+  <p class="cta-sub reveal">Get protected in 24 hours. No agents to install. No complexity. Just security that works.</p>
+  <div class="cta-form reveal">
+    <input type="email" class="cta-input" placeholder="your@company.com" id="ctaEmail"/>
+  <button
+        class="cta-submit"
+        onclick="window.location.href='404pages.html'"
+    >
+        Start Free Trial
+    </button>
+  </div>
+  <div style="margin-top: 1.5rem; font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dim); letter-spacing: 1px;" class="reveal">14-day free trial • No credit card required • Cancel anytime</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+           <img src="assests/logo-dark.png" alt="NexusShield Logo" class="footer-logo"/>
+            <p class="tagline">ADVANCED CYBER DEFENSE PLATFORM</p>
+
+            <p>
+                Securing digital infrastructure with AI-powered threat
+                detection, zero-trust architecture, and 24/7 monitoring.
+            </p>
+
+            <div class="system-status">
+                <span>●</span> SECURE NETWORK ACTIVE
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h4>NAVIGATION</h4>
+            <a href="404pages.html">Home</a>
+            <a href="404pages.html">Services</a>
+            <a href="404pages.html">Solutions</a>
+            <a href="404pages.html">Pricing</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>SECURITY</h4>
+            <a href="404pages.html">Threat Intelligence</a>
+            <a href="404pages.html">Pen Testing</a>
+            <a href="404pages.html">Cloud Security</a>
+            <a href="404pages.html">SOC Monitoring</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>NETWORK STATUS</h4>
+            <p>Threats Blocked: 12,847</p>
+            <p>Servers Online: 128</p>
+            <p>Global Nodes: 42</p>
+            <p>Uptime: 99.99%</p>
+        </div>
+
+    </div>
+
+    <div class="footer-terminal">
+        <span>> SYSTEM STATUS : ONLINE</span><br>
+        <span>> FIREWALL : ACTIVE</span><br>
+        <span>> ENCRYPTION : AES-256 ENABLED</span><br>
+        <span>> LAST SECURITY SCAN : SUCCESSFUL</span>
+    </div>
+
+    <div class="footer-bottom">
+
+        <div>
+            © 2025 NexusShield Cyber Security Platform
+        </div>
+
+        <div>
+            <a href="404pages.html">Privacy</a> |
+            <a href="404pages.html">Terms</a> |
+            <a href="404pages.html">Security Policy</a>
+        </div>
+
+        <div>
+            security@nexusshield.io
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
